@@ -1,0 +1,35 @@
+{
+  "name": "physical-ai-robotics-book",
+  "version": "1.0.0",
+  "description": "Physical AI & Humanoid Robotics Textbook with AI Chatbot",
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/physical-ai-robotics-book#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/physical-ai-robotics-book.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/physical-ai-robotics-book/issues"
+  },
+  "scripts": {
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "deploy": "docusaurus deploy",
+    "serve": "docusaurus serve",
+    "clear": "docusaurus clear"
+  },
+  "dependencies": {
+    "@docusaurus/core": "^3.1.0",
+    "@docusaurus/preset-classic": "^3.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "^3.1.0",
+    "@docusaurus/types": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

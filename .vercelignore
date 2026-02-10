@@ -1,0 +1,8 @@
+node_modules
+.docusaurus
+.cache
+build
+.env
+.env.local
+*.log
+.DS_Store

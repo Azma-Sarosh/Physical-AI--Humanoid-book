@@ -1,0 +1,147 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                    🚀 VERCEL DEPLOYMENT CHECKLIST 🚀                        ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✅ COMPLETED:
+  ✓ Vercel CLI installed (v50.14.1)
+  ✓ Project built and tested locally
+  ✓ Git repository initialized
+  ✓ All files committed
+  ✓ Documentation created
+
+⏳ TO DO (5 MINUTES):
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STEP 1: LOGIN TO VERCEL                                                     │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Open your terminal and run:
+
+    vercel login
+
+→ Browser will open
+→ Choose login method (GitHub recommended)
+→ Complete authentication
+→ Return to terminal
+
+Status: [ ] Done
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STEP 2: DEPLOY PREVIEW                                                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Run:
+
+    vercel
+
+Answer prompts:
+  • Set up and deploy? → Y
+  • Which scope? → [Select your account]
+  • Link to existing project? → N
+  • Project name? → physical-ai-robotics-book
+  • Directory? → ./
+  • Override settings? → N
+
+→ Wait 2-3 minutes for build
+→ You'll get a preview URL
+
+Status: [ ] Done
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STEP 3: DEPLOY TO PRODUCTION                                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Run:
+
+    vercel --prod
+
+→ Wait 1-2 minutes
+→ Get your production URL!
+
+Status: [ ] Done
+
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STEP 4: VERIFY DEPLOYMENT                                                   │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Open your Vercel URL and check:
+
+  [ ] Site loads correctly
+  [ ] All 19 chapters accessible
+  [ ] Chatbot button appears (bottom-right)
+  [ ] Chatbot opens and responds
+  [ ] Dark mode toggle works
+  [ ] Mobile responsive
+  [ ] No console errors (F12)
+
+Status: [ ] Done
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 YOUR DEPLOYMENT URL:
+
+After Step 3, you'll get:
+
+    https://physical-ai-robotics-book-xxxxx.vercel.app
+
+Copy this URL and share it!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📊 EXPECTED BUILD OUTPUT:
+
+When running `vercel --prod`, you should see:
+
+    🔍 Inspect: https://vercel.com/...
+    ✅ Production: https://physical-ai-robotics-book.vercel.app [copied]
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎉 AFTER DEPLOYMENT:
+
+1. [ ] Test all features
+2. [ ] Share URL on social media
+3. [ ] Add to your portfolio
+4. [ ] Enable Vercel Analytics (optional)
+5. [ ] Add custom domain (optional)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🆘 TROUBLESHOOTING:
+
+Problem: "vercel: command not found"
+Solution: Run `npm install -g vercel` again
+
+Problem: Login fails
+Solution: Go to https://vercel.com and sign up manually
+
+Problem: Build fails
+Solution: Check error message, test locally with `npm run build`
+
+Problem: 404 errors on deployed site
+Solution: Check `baseUrl: '/'` in docusaurus.config.js
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📞 SUPPORT:
+
+• Vercel Docs: https://vercel.com/docs
+• Vercel Support: https://vercel.com/support
+• Docusaurus Docs: https://docusaurus.io/docs
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ READY TO DEPLOY!
+
+Open your terminal and start with:
+
+    vercel login
+
+Good luck! Your textbook will be live in 5 minutes! 🚀
+
+═══════════════════════════════════════════════════════════════════════════════
